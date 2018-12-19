@@ -1,0 +1,6 @@
+# Loading Up the ModPack
+## RAM
+* When it comes to a modpack or minecraft in general it loves to DESTROY your computer ram, **having at least 6GB of ram allocated(dedicated to minecraft) is recommended** if you have a modpack greater than 188 mods.
+### Allocating Ram
+* Normally with these Java Arguments this is setup easily, just paste them as the link shows into the argument of the Twitch client. [Replace the text in the original box with this:](https://gyazo.com/c91ecac575f548178ea481f63190ad00)
+* **-mx6G -XX:+UseLargePages -XX:MaxGCPauseMillis=250 -XX:InitiatingHeapOccupancyPercent=10 -XX:AllocatePrefetchStyle=1 -XX:+UseSuperWord -XX:+OptimizeFill -XX:LoopUnrollMin=4 -XX:LoopMaxUnroll=16 -XX:+UseLoopPredicate -XX:+RangeCheckElimination -XX:+CMSCleanOnEnter -XX:+EliminateLocks -XX:+DoEscapeAnalysis -XX:+TieredCompilation -XX:+UseCodeCacheFlushing -XX:+UseFastJNIAccessors -XX:+CMSScavengeBeforeRemark -XX:+ExplicitGCInvokesConcurrentAndUnloadsClasses -XX:+ScavengeBeforeFullGC -XX:+AlwaysPreTouch -XX:+UseFastAccessorMethods -XX:+UnlockExperimentalVMOptions -XX:G1HeapWastePercent=10 -XX:G1MaxNewSizePercent=10 -XX:G1HeapRegionSize=32M -XX:G1NewSizePercent=10 -XX:MaxGCPauseMillis=100 -XX:+OptimizeStringConcat -XX:+UseParNewGC -XX:+UseNUMA -XX:+UseCompressedOops -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled -XX:SurvivorRatio=2 -XX:+DisableExplicitGC** 
